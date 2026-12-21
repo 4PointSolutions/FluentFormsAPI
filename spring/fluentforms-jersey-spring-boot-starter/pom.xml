@@ -10,15 +10,15 @@
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
 	<artifactId>fluentforms-jersey-spring-boot-starter</artifactId>
-	<version>0.0.5</version>
+	<version>0.0.6-SNAPSHOT</version>
 	<name>FluentForms Jersey Spring Boot Starter</name>
 	<description>Spring Boot starter for FluentForms library using Jersey</description>
 	<properties>
 		<java.version>17</java.version>
 		<jasypt.spring.boot.version>4.0.4</jasypt.spring.boot.version>
 		<jasypt.maven.plugin.version>4.0.4</jasypt.maven.plugin.version>
-		<fluentforms.version>0.0.5</fluentforms.version>
-		<fluentforms-jersey-autoconfigure.version>0.0.5</fluentforms-jersey-autoconfigure.version>
+		<fluentforms.version>0.0.6-SNAPSHOT</fluentforms.version>
+		<fluentforms-jersey-autoconfigure.version>0.0.6-SNAPSHOT</fluentforms-jersey-autoconfigure.version>
 	</properties>
 
 	<distributionManagement>
