@@ -10,12 +10,12 @@
 	</parent>
 	<groupId>com._4point.aem.fluentforms</groupId>
 	<artifactId>fluentforms-sample-cli-app</artifactId>
-	<version>0.0.5-SNAPSHOT</version>
+	<version>0.0.5</version>
 	<name>Simple Sample App</name>
 
 	<properties>
 		<java.version>25</java.version>
-		<fluentforms.spring.boot.starter.version>0.0.5-SNAPSHOT</fluentforms.spring.boot.starter.version>
+		<fluentforms.spring.boot.starter.version>0.0.5</fluentforms.spring.boot.starter.version>
 	</properties>
 
 	<distributionManagement>
