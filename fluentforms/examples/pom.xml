@@ -43,7 +43,7 @@
 		<dependency>
 			<groupId>com._4point.aem</groupId>
 			<artifactId>fluentforms.core</artifactId>
-			<version>0.0.5-SNAPSHOT</version>
+			<version>0.0.5</version>
 		</dependency>
 	</dependencies>
 </project>
