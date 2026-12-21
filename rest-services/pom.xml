@@ -14,7 +14,7 @@
 	<groupId>com._4point.aem.docservices</groupId>
 	<artifactId>rest-services</artifactId>
 	<packaging>pom</packaging>
-	<version>0.0.5-SNAPSHOT</version>
+	<version>0.0.5</version>
 	<description>AEM Document Services REST Services</description>
 
 	<!--
