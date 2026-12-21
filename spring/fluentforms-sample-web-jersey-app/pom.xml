@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>com._4point.aem.fluentforms</groupId>
 	<artifactId>fluentforms-sample-web-app</artifactId>
-	<version>0.0.5</version>
+	<version>0.0.6-SNAPSHOT</version>
 	<name>Fluent Forms Spring Boot Sample Jersey Web Application</name>
 	<description>Sample Spring Boot Web Application (using Jersey JAX-RS) that utilizes the Fluent Forms Spring Boot Starters</description>
 
@@ -18,7 +18,7 @@
 		<java.version>25</java.version>
 		<wiremock.version>4.0.0-beta.36</wiremock.version>
 		<wiremock-spring-boot.version>4.2.1</wiremock-spring-boot.version>
-		<fluentforms.jersey.spring.boot.starter.version>0.0.5</fluentforms.jersey.spring.boot.starter.version>
+		<fluentforms.jersey.spring.boot.starter.version>0.0.6-SNAPSHOT</fluentforms.jersey.spring.boot.starter.version>
 		<fp.hamcrest.matchers.version>0.0.4-SNAPSHOT</fp.hamcrest.matchers.version>
 	</properties>
 
